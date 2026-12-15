@@ -1,0 +1,4 @@
+crewai[litellm]>=1.0,<2
+tavily-python
+scrapegraph-py>=2
+agentops
